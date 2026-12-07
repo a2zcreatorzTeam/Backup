@@ -1,0 +1,1162 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Imunify Security 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/imunify-security\n"
+"Last-Translator: CloudLinux\n"
+"Language-Team: Russian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-01-21T09:14:34+00:00\n"
+"PO-Revision-Date: 2025-01-21T09:14:34+00:00\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: imunify-security\n"
+
+#. translators: 1: the entry, 2: path of another site in the network, such as /site2, 3: the address the entry covers on that site.
+#, php-format
+msgid "\"%1$s\" points into %2$s, another site in this network. Paths are relative to each site's address, so on that site this entry covers %3$s."
+msgstr "\"%1$s\" указывает на %2$s — другой сайт этой сети. Пути задаются относительно адреса каждого сайта, поэтому на том сайте эта запись охватывает %3$s."
+
+#. translators: 1: the entry, 2: path of another site in the network, such as /site2, 3: the address the entry covers on that site, 4: the path to enter instead.
+#, php-format
+msgid "\"%1$s\" points into %2$s, another site in this network. Paths are relative to each site's address, so on that site this entry covers %3$s. To cover %4$s on every site, enter %4$s."
+msgstr "\"%1$s\" указывает на %2$s — другой сайт этой сети. Пути задаются относительно адреса каждого сайта, поэтому на том сайте эта запись охватывает %3$s. Чтобы охватить %4$s на каждом сайте, введите %4$s."
+
+msgid "The allowlist was not sent in the expected format. Nothing was saved."
+msgstr "Список разрешённых передан в неожиданном формате. Ничего не сохранено."
+
+#. translators: %d: position of the entry in its list, starting at 1.
+#, php-format
+msgid "Entry %d is not in the expected format."
+msgstr "Запись %d имеет неверный формат."
+
+#. translators: %d: position of the entry in its list, starting at 1.
+#, php-format
+msgid "Entry %d is empty."
+msgstr "Запись %d пуста."
+
+#. translators: %d: position of the entry in its list, starting at 1.
+#, php-format
+msgid "Entry %d contains characters that are not allowed."
+msgstr "Запись %d содержит недопустимые символы."
+
+#. translators: 1: the entry, shortened, 2: maximum number of characters.
+#, php-format
+msgid "\"%1$s\" is longer than %2$d characters."
+msgstr "Запись \"%1$s\" слишком длинная (максимум символов: %2$d)."
+
+#. translators: 1: the first entry over the limit, 2: maximum number of entries in the list.
+#, php-format
+msgid "\"%1$s\" is over the limit of %2$d entries for this list."
+msgstr "Запись \"%1$s\" превышает лимит этого списка (максимум записей: %2$d)."
+
+#. translators: 1: the entry, 2: path of the site's home URL, such as /blog.
+#, php-format
+msgid "\"%1$s\" starts with your site's path, %2$s. Paths here are relative to it, so leave that part out."
+msgstr "\"%1$s\" начинается с пути вашего сайта (%2$s). Пути здесь указываются относительно него, поэтому эту часть нужно опустить."
+
+#. translators: 1: the entry, 2: path of the site's home URL, such as /blog.
+#, php-format
+msgid "\"%1$s\" is outside your site's path, %2$s. Paths here are relative to it, so this entry covers a different page."
+msgstr "\"%1$s\" находится вне пути вашего сайта (%2$s). Пути здесь указываются относительно него, поэтому эта запись охватывает другую страницу."
+
+#. translators: 1: the entry, 2: minimum number of characters.
+#, php-format
+msgid "\"%1$s\" is shorter than %2$d characters."
+msgstr "Запись \"%1$s\" слишком короткая (минимум символов: %2$d)."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" is not a valid IPv4 or IPv6 address or CIDR range."
+msgstr "\"%s\" не является допустимым адресом IPv4 или IPv6 либо диапазоном CIDR."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" covers every IP address. To turn bot protection off, use its on/off switch."
+msgstr "\"%s\" охватывает все IP-адреса. Чтобы отключить защиту от ботов, используйте её переключатель."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" is a very large range. Every address in it skips bot protection."
+msgstr "\"%s\" — очень большой диапазон. Все адреса в нём будут обходить защиту от ботов."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" is not a valid REST API route prefix. Use letters, digits, dots, dashes and underscores, and * for one whole segment."
+msgstr "\"%s\" не является допустимым префиксом маршрута REST API. Используйте буквы, цифры, точки, дефисы и подчёркивания, а также * для одного целого сегмента."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" starts with *. The first segment must be a fixed namespace, such as myplugin/."
+msgstr "\"%s\" начинается с *. Первый сегмент должен быть фиксированным пространством имён, например myplugin/."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" is part of the WordPress core REST API. Bots can use it to read your content."
+msgstr "\"%s\" входит в REST API ядра WordPress. Боты могут использовать его для чтения содержимого вашего сайта."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" must start with /."
+msgstr "Запись \"%s\" должна начинаться с /."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" covers the whole site. To turn bot protection off, use its on/off switch."
+msgstr "\"%s\" охватывает весь сайт. Чтобы отключить защиту от ботов, используйте её переключатель."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" is made only of * segments, so it covers almost every page."
+msgstr "\"%s\" состоит только из сегментов *, поэтому охватывает почти все страницы."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" contains a . or .. segment."
+msgstr "\"%s\" содержит сегмент «.» или «..»."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" contains a query string or fragment (? or #). They are ignored when matching, so remove them."
+msgstr "\"%s\" содержит строку запроса или фрагмент (? или #). При сопоставлении они игнорируются, поэтому удалите их."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" uses * inside a segment. * can only stand for one whole segment, as in /downloads/*."
+msgstr "\"%s\" использует * внутри сегмента. Символ * может заменять только один целый сегмент, например /downloads/*."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" covers a sensitive WordPress path. Bots that reach it skip bot protection."
+msgstr "\"%s\" охватывает важный служебный путь WordPress. Боты, обращающиеся к нему, будут обходить защиту от ботов."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" is a REST API path. Use the REST API routes list instead: it also matches ?rest_route= requests, and a path entry does not."
+msgstr "\"%s\" — это путь REST API. Используйте вместо этого список маршрутов REST API: он также охватывает запросы ?rest_route=, а запись пути — нет."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" allows every AJAX action of every plugin. To allow one service, add its IP address instead."
+msgstr "\"%s\" разрешает все действия AJAX всех плагинов. Чтобы разрешить один сервис, добавьте вместо этого его IP-адрес."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "\"%s\" is part of normal web browser user agents, so it would allow almost every visitor."
+msgstr "\"%s\" входит в User-Agent обычных веб-браузеров, поэтому будут разрешены почти все посетители."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "Anyone can send \"%s\" as their user agent. Use it only for tools you cannot allowlist by IP address."
+msgstr "Кто угодно может отправить \"%s\" в качестве User-Agent. Используйте это только для инструментов, которые нельзя добавить в список разрешённых по IP-адресу."
+
+msgid "Allowlist"
+msgstr "Список разрешённых"
+
+msgid "Manage ›"
+msgstr "Управление ›"
+
+msgid "Requests that match a rule skip bot checks and rate limits. Your entries are added to the rules your hosting provider set in Imunify360 and the rules Imunify Security maintains for you. You cannot change those rules here. They update automatically."
+msgstr "Запросы, совпавшие с правилом, не проходят проверку на ботов и ограничение частоты. Ваши записи добавляются к правилам, заданным хостинг-провайдером в Imunify360, и к правилам, которые поддерживает Imunify Security. Эти правила нельзя изменить здесь. Они обновляются автоматически."
+
+msgid "Only a network administrator can change the allowlist. It applies to every site in this network."
+msgstr "Изменять список разрешённых может только администратор сети. Он применяется ко всем сайтам этой сети."
+
+msgid "The entries apply to every site in this network."
+msgstr "Записи применяются ко всем сайтам этой сети."
+
+msgid "Allowlist lists"
+msgstr "Разделы списка разрешённых"
+
+#. translators: %d: number of rules for requests the server sends to itself.
+#, php-format
+msgid "Also always allowed: requests that this server sends to itself (%d rule)."
+msgid_plural "Also always allowed: requests that this server sends to itself (%d rules)."
+msgstr[0] "Также всегда разрешены: запросы, которые этот сервер отправляет самому себе (%d правило)."
+msgstr[1] "Также всегда разрешены: запросы, которые этот сервер отправляет самому себе (%d правила)."
+msgstr[2] "Также всегда разрешены: запросы, которые этот сервер отправляет самому себе (%d правил)."
+
+msgid "No unsaved changes"
+msgstr "Нет несохранённых изменений"
+
+msgid "Discard"
+msgstr "Сбросить"
+
+msgid "Save changes"
+msgstr "Сохранить изменения"
+
+#. translators: %s: the entry that was added.
+#, php-format
+msgid "%s was added. Save the changes to apply it."
+msgstr "Запись %s добавлена. Сохраните изменения, чтобы применить её."
+
+#. translators: %s: the entry.
+#, php-format
+msgid "%s is already in your list."
+msgstr "Запись %s уже есть в вашем списке."
+
+#. translators: %s: maximum number of entries in the list.
+#, php-format
+msgid "This list is full (%s entries). Remove an entry first."
+msgstr "Список заполнен (максимум записей: %s). Сначала удалите запись."
+
+msgid "Add anyway"
+msgstr "Всё равно добавить"
+
+msgid "Remove"
+msgstr "Удалить"
+
+#. translators: %s: the entry to remove.
+#, php-format
+msgid "Remove %s"
+msgstr "Удалить %s"
+
+msgid "Undo"
+msgstr "Отменить"
+
+#. translators: %s: the removed entry.
+#, php-format
+msgid "Undo removing %s"
+msgstr "Отменить удаление %s"
+
+msgid "new"
+msgstr "новая"
+
+#. translators: 1: formatted number of entries in the list, 2: formatted maximum number of entries.
+#, php-format
+msgid "%1$s of %2$s"
+msgstr "%1$s из %2$s"
+
+#. translators: %s: number of entries added or removed and not saved yet.
+#, php-format
+msgid "Unsaved changes: %s"
+msgstr "Несохранённые изменения: %s"
+
+msgid "Checking…"
+msgstr "Проверка…"
+
+msgid "Saving…"
+msgstr "Сохранение…"
+
+msgid "Wait until the changes are saved, then add the entry again."
+msgstr "Дождитесь сохранения изменений, затем добавьте запись снова."
+
+msgid "The request failed. Check your connection and try again."
+msgstr "Не удалось выполнить запрос. Проверьте подключение и повторите попытку."
+
+msgid "Your session has expired. Reload the page and try again."
+msgstr "Срок действия сеанса истёк. Перезагрузите страницу и повторите попытку."
+
+#. translators: 1: kind of rule, such as "Path", 2: the rule, 3: who manages it, such as "added by you".
+#, php-format
+msgid "Allowlisted, matched by %1$s rule %2$s (%3$s)."
+msgstr "В списке разрешённых: совпадение по правилу %2$s (%1$s, %3$s)."
+
+msgid "The request skips bot checks and rate limits."
+msgstr "Запрос не проходит проверку на ботов и ограничение частоты."
+
+msgid "Not allowlisted."
+msgstr "Нет в списке разрешённых."
+
+msgid "No rule matches, so the request goes through bot checks and rate limits as usual."
+msgstr "Ни одно правило не совпало, поэтому запрос проходит проверку на ботов и ограничение частоты в обычном режиме."
+
+#. translators: %s: the note the site owner wrote for the entry.
+#, php-format
+msgid "Your note: %s"
+msgstr "Ваша заметка: %s"
+
+#. translators: %s: path and query of the request that was checked.
+#, php-format
+msgid "Checked request: %s"
+msgstr "Проверенный запрос: %s"
+
+msgid "Bot protection is off on this site, so no request is checked right now."
+msgstr "Защита от ботов на этом сайте отключена, поэтому сейчас запросы не проверяются."
+
+msgid "You are not allowed to change the allowlist."
+msgstr "У вас нет прав на изменение списка разрешённых."
+
+msgid "Invalid request."
+msgstr "Недействительный запрос."
+
+msgid "Nothing was saved. Fix the entries marked in red and save again."
+msgstr "Ничего не сохранено. Исправьте записи, отмеченные красным, и сохраните снова."
+
+msgid "Not saved. Please try again."
+msgstr "Не сохранено. Повторите попытку."
+
+msgid "Saved. The new rules take effect within an hour."
+msgstr "Сохранено. Новые правила вступят в силу в течение часа."
+
+msgid "Saved. The new rules apply from the next request."
+msgstr "Сохранено. Новые правила применяются начиная со следующего запроса."
+
+msgid "Some of your unsaved entries are not valid. Fix them, then check again."
+msgstr "Некоторые несохранённые записи недопустимы. Исправьте их и проверьте снова."
+
+msgid "Enter a full URL, such as https://example.com/feed/, or a path that starts with /."
+msgstr "Введите полный URL, например https://example.com/feed/, или путь, начинающийся с /."
+
+msgid "Enter one IPv4 or IPv6 address."
+msgstr "Введите один адрес IPv4 или IPv6."
+
+msgid "The user agent must be one line of text, up to 2,048 bytes."
+msgstr "User-Agent должен быть одной строкой текста размером не более 2048 байт."
+
+msgid "set by your hosting provider in Imunify360"
+msgstr "задано хостинг-провайдером в Imunify360"
+
+msgid "maintained by Imunify Security"
+msgstr "поддерживается Imunify Security"
+
+msgid "added by you"
+msgstr "добавлено вами"
+
+msgid "added by you, not saved yet"
+msgstr "добавлено вами, ещё не сохранено"
+
+#. translators: %s: formatted number of allowlist rules in effect.
+#, php-format
+msgid "%s rule in effect"
+msgid_plural "%s rules in effect"
+msgstr[0] "%s действующее правило"
+msgstr[1] "%s действующих правила"
+msgstr[2] "%s действующих правил"
+
+#. translators: %s: formatted number of allowlist entries the site owner added.
+#, php-format
+msgid "%s added by you"
+msgid_plural "%s added by you"
+msgstr[0] "Добавлено вами: %s"
+msgstr[1] "Добавлено вами: %s"
+msgstr[2] "Добавлено вами: %s"
+
+#. translators: %s: formatted number of allowlist rules in effect.
+#, php-format
+msgid "Manage allowlist (%s rule) ›"
+msgid_plural "Manage allowlist (%s rules) ›"
+msgstr[0] "Управление списком разрешённых (%s правило) ›"
+msgstr[1] "Управление списком разрешённых (%s правила) ›"
+msgstr[2] "Управление списком разрешённых (%s правил) ›"
+
+msgid "WordPress cron"
+msgstr "Cron WordPress"
+
+msgid "REST API discovery (the root only)"
+msgstr "Обнаружение REST API (только корень)"
+
+msgid "Site Health checks only"
+msgstr "Только проверки «Здоровья сайта»"
+
+msgid "WooCommerce cart"
+msgstr "Корзина WooCommerce"
+
+msgid "WooCommerce checkout"
+msgstr "Оформление заказа WooCommerce"
+
+msgid "WooCommerce store requests"
+msgstr "Запросы магазина WooCommerce"
+
+msgid "User agents are easy to fake. Any bot can send the same text and skip all checks. Use an IP address instead when the service publishes one."
+msgstr "User-Agent легко подделать. Любой бот может отправить такой же текст и обойти все проверки. Если сервис публикует свои IP-адреса, используйте вместо этого IP-адрес."
+
+msgid "Note (optional)"
+msgstr "Заметка (необязательно)"
+
+msgid "What is it for?"
+msgstr "Для чего это нужно?"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Your entries"
+msgstr "Ваши записи"
+
+msgid "Entry"
+msgstr "Запись"
+
+msgid "Note"
+msgstr "Заметка"
+
+msgid "Maintained by Imunify Security"
+msgstr "Поддерживается Imunify Security"
+
+msgid "For"
+msgstr "Назначение"
+
+msgid "See whether a request would be allowlisted, and by which rule. Your unsaved changes are included. No request is sent to your site."
+msgstr "Узнайте, будет ли запрос разрешён списком и по какому правилу. Несохранённые изменения учитываются. Запрос на сайт не отправляется."
+
+#. translators: %s: path of the site's home URL, such as /blog.
+#, php-format
+msgid "Paths are relative to your site's path, %s."
+msgstr "Пути указываются относительно пути вашего сайта: %s."
+
+msgid "Check a request"
+msgstr "Проверить запрос"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "https://example.com/feed/"
+msgstr "https://example.com/feed/"
+
+msgid "203.0.113.24"
+msgstr "203.0.113.24"
+
+msgid "MyMonitor/1.0"
+msgstr "MyMonitor/1.0"
+
+msgid "Check"
+msgstr "Проверить"
+
+msgid "IP addresses"
+msgstr "IP-адреса"
+
+msgid "REST API routes"
+msgstr "Маршруты REST API"
+
+msgid "Paths"
+msgstr "Пути"
+
+msgid "User agents"
+msgstr "User-Agent"
+
+msgid "One IPv4 or IPv6 address, or a CIDR range. Requests from these addresses are always allowlisted."
+msgstr "Один адрес IPv4 или IPv6 либо диапазон CIDR. Запросы с этих адресов всегда разрешены."
+
+msgid "IP address or range"
+msgstr "IP-адрес или диапазон"
+
+msgid "203.0.113.24 or 198.51.100.0/24"
+msgstr "203.0.113.24 или 198.51.100.0/24"
+
+msgid "You have not added any IP addresses."
+msgstr "Вы не добавили ни одного IP-адреса."
+
+#. translators: 1: example route prefix, 2: REST URL form, 3: query-string form, 4: the wildcard character, 5: example prefix with a wildcard.
+#, php-format
+msgid "A route prefix such as %1$s. It covers every route below it, sent as %2$s or %3$s. %4$s stands for one whole segment, as in %5$s. You can paste a full URL."
+msgstr "Префикс маршрута, например %1$s. Он охватывает все вложенные маршруты, отправленные как %2$s или %3$s. %4$s заменяет один целый сегмент, например %5$s. Можно вставить полный URL."
+
+msgid "myplugin/v1/ or a full /wp-json/… URL"
+msgstr "myplugin/v1/ или полный URL /wp-json/…"
+
+msgid "You have not added any REST API routes."
+msgstr "Вы не добавили ни одного маршрута REST API."
+
+msgid "Updated automatically."
+msgstr "Обновляются автоматически."
+
+#. translators: 1: example path, 2: a path below it, 3: a path that is not below it, 4: the wildcard character, 5: example path with a wildcard.
+#, php-format
+msgid "A path such as %1$s. It covers the path and everything below it (%2$s, not %3$s). %4$s stands for one whole segment, as in %5$s. The query string is not matched."
+msgstr "Путь, например %1$s. Он охватывает сам путь и всё, что вложено в него (%2$s, но не %3$s). %4$s заменяет один целый сегмент, например %5$s. Строка запроса не учитывается."
+
+msgid "/my-path or a full URL"
+msgstr "/my-path или полный URL"
+
+msgid "You have not added any paths."
+msgstr "Вы не добавили ни одного пути."
+
+msgid "Updated with the plugin."
+msgstr "Обновляются вместе с плагином."
+
+#. translators: %s: example user agent text.
+#, php-format
+msgid "Text that the user agent contains, at least 4 characters, in any letter case. Use the part that names the tool, for example %s."
+msgstr "Текст, который содержится в User-Agent, не короче 4 символов, без учёта регистра. Используйте часть с названием инструмента, например %s."
+
+msgid "User agent text"
+msgstr "Текст User-Agent"
+
+msgid "MyMonitor"
+msgstr "MyMonitor"
+
+msgid "You have not added any user agents."
+msgstr "Вы не добавили ни одного значения User-Agent."
+
+#. Plugin Name of the plugin
+msgid "Imunify Security"
+msgstr "Imunify Security"
+
+#. Description of the plugin
+msgid "Imunify Security plugin for WordPress is a comprehensive tool offering malware scanning, firewall protection, and intrusion detection for WordPress websites."
+msgstr "Плагин Imunify Security для WordPress - это комплексный инструмент, предлагающий сканирование на наличие вредоносных программ, защиту брандмауэра и обнаружение вторжений для сайтов WordPress."
+
+#. Author of the plugin
+msgid "CloudLinux"
+msgstr "CloudLinux"
+
+#. Author URI of the plugin
+msgid "https://www.cloudlinux.com"
+msgstr "https://www.cloudlinux.com"
+
+msgctxt "scan date format"
+msgid "j M"
+msgstr "j M"
+
+msgctxt "scan time format"
+msgid "g:i A"
+msgstr "H:i"
+
+#. translators: 1: Date (e.g. "25 Dec"), 2: Time (e.g. "8:00 PM")
+#, php-format
+msgctxt "scan time"
+msgid "%1$s at %2$s"
+msgstr "%1$s в %2$s"
+
+msgctxt "detection date format"
+msgid "M j"
+msgstr "j M"
+
+msgid "Malware Scanning"
+msgstr "Сканирование вредоносных программ"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Proactive Defence"
+msgstr "Проактивная защита"
+
+msgid "Not protected"
+msgstr "Не защищено"
+
+msgid "Imunify Software is not installed"
+msgstr "Программное обеспечение Imunify не установлено"
+
+msgid "Get Imunify360"
+msgstr "Получить Imunify360"
+
+msgid "Protected"
+msgstr "Защищено"
+
+msgid "Last scan:"
+msgstr "Последнее сканирование:"
+
+msgid "Next scan:"
+msgstr "Следующее сканирование:"
+
+msgid "No malware found"
+msgstr "Вредоносные программы не найдены"
+
+msgid "Snooze for:"
+msgstr "Отложить на:"
+
+#. translators: %d: number of weeks
+#, php-format
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d неделю"
+msgstr[1] "%d недели"
+msgstr[2] "%d недель"
+
+msgid "Snooze"
+msgstr "Отложить"
+
+msgid "never"
+msgstr "никогда"
+
+msgid "not scheduled"
+msgstr "не запланировано"
+
+#. Plugin URI of the plugin
+msgid "https://imunify360.com/imunify-security-wp-plugin/"
+msgstr "https://imunify360.com/imunify-security-wp-plugin/"
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "Malware Cleanup"
+msgstr "Очистка от вредоносных программ"
+
+msgid "Invalid snooze duration"
+msgstr "Недопустимая длительность откладывания"
+
+#. translators: %d: number of malware items found
+#, php-format
+msgid "%d malware found"
+msgid_plural "%d malware found"
+msgstr[0] "Найден %d вредоносный файл"
+msgstr[1] "Найдено %d вредоносных файла"
+msgstr[2] "Найдено %d вредоносных файлов"
+
+msgid "Cleaned"
+msgstr "Очищено"
+
+msgid "Content removed"
+msgstr "Содержимое удалено"
+
+msgid "Cleanup in progress"
+msgstr "Очистка в процессе"
+
+msgid "Infected"
+msgstr "Заражено"
+
+msgid "Quarantined"
+msgstr "В карантине"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Get protected"
+msgstr "Получить защиту"
+
+msgid "Insufficient permissions."
+msgstr "Недостаточно прав."
+
+msgid "Invalid security token."
+msgstr "Недействительный токен безопасности."
+
+msgid "Invalid input data."
+msgstr "Недействительные входные данные."
+
+msgid "Field Exists"
+msgstr "Поле существует"
+
+msgid "Field Equals"
+msgstr "Поле равно"
+
+msgid "Field Contains"
+msgstr "Поле содержит"
+
+msgid "Field Regex"
+msgstr "Регулярное выражение поля"
+
+msgid "XSS Detection"
+msgstr "Обнаружение XSS"
+
+msgid "SQL Injection Detection"
+msgstr "Обнаружение SQL-инъекций"
+
+msgid "Missing Capability"
+msgstr "Отсутствующая возможность"
+
+msgid "Checks if a field exists in GET or POST data."
+msgstr "Проверяет наличие поля в данных GET или POST."
+
+msgid "Checks if a field equals a specific value after sanitization."
+msgstr "Проверяет, равно ли поле определённому значению после очистки."
+
+msgid "Checks if a field contains a specific value."
+msgstr "Проверяет, содержит ли поле определённое значение."
+
+msgid "Checks if a field matches a regular expression pattern."
+msgstr "Проверяет соответствие поля шаблону регулярного выражения."
+
+msgid "Detects XSS (Cross-Site Scripting) attacks in field data."
+msgstr "Обнаруживает атаки XSS (межсайтовый скриптинг) в данных поля."
+
+msgid "Detects SQL injection attacks in field data."
+msgstr "Обнаруживает атаки SQL-инъекций в данных поля."
+
+msgid "Check if user is missing a specific WordPress capability"
+msgstr "Проверяет, отсутствует ли у пользователя определённая возможность WordPress"
+
+msgid "Pass"
+msgstr "Разрешить"
+
+msgid "Block"
+msgstr "Заблокировать"
+
+msgid "Allows the action to proceed normally."
+msgstr "Позволяет действию продолжить выполнение в обычном режиме."
+
+msgid "Blocks the action and returns a 403 response."
+msgstr "Блокирует действие и возвращает ответ 403."
+
+#. translators: %d: number of seconds
+#, php-format
+msgid "%d sec ago"
+msgid_plural "%d secs ago"
+msgstr[0] "%d сек. назад"
+msgstr[1] "%d сек. назад"
+msgstr[2] "%d сек. назад"
+
+#. translators: %d: number of minutes
+#, php-format
+msgid "%d min ago"
+msgid_plural "%d mins ago"
+msgstr[0] "%d мин. назад"
+msgstr[1] "%d мин. назад"
+msgstr[2] "%d мин. назад"
+
+#. translators: %d: number of hours
+#, php-format
+msgid "%d hr ago"
+msgid_plural "%d hrs ago"
+msgstr[0] "%d ч назад"
+msgstr[1] "%d ч назад"
+msgstr[2] "%d ч назад"
+
+msgid "Malware Protection"
+msgstr "Защита от вредоносных программ"
+
+msgid "Web Application Firewall"
+msgstr "Межсетевой экран веб-приложений"
+
+msgid "Latest incidents (7 days)"
+msgstr "Последние инциденты (7 дней)"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Component"
+msgstr "Компонент"
+
+msgid "CVE"
+msgstr "CVE"
+
+msgid "Severity"
+msgstr "Уровень опасности"
+
+msgid "Count"
+msgstr "Количество"
+
+msgid "Attacks are logged but not blocked. Upgrade to Imunify360 to enable full WAF protection."
+msgstr "Атаки регистрируются, но не блокируются. Обновите систему до Imunify360, чтобы включить полную защиту WAF."
+
+msgid "Upgrade now"
+msgstr "Обновить сейчас"
+
+msgid "Monitoring"
+msgstr "Мониторинг"
+
+msgid "Hide notifications"
+msgstr "Скрыть уведомления"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Rule ID is required."
+msgstr "Требуется идентификатор правила."
+
+msgid "Show more results"
+msgstr "Показать больше результатов"
+
+#. translators: %d: number of malware items
+#, php-format
+msgid "Malware Protection (%d)"
+msgstr "Защита от вредоносных программ (%d)"
+
+#. translators: %d: number of WAF incidents
+#, php-format
+msgid "Web Application Firewall (%d)"
+msgstr "Межсетевой экран веб-приложений (%d)"
+
+msgid "Probabilistic Trigger"
+msgstr "Вероятностный триггер"
+
+msgid "Triggers with a configurable probability per request."
+msgstr "Срабатывает с настраиваемой вероятностью для каждого запроса."
+
+msgid "Could not update bot protection settings. Please try again."
+msgstr "Не удалось обновить настройки защиты от ботов. Повторите попытку."
+
+msgid "Could not update statistics settings. Please try again."
+msgstr "Не удалось обновить настройки статистики. Повторите попытку."
+
+msgid "request"
+msgstr "запрос"
+
+msgid "requests"
+msgstr "запросов"
+
+#. translators: 1: bot name, 2: formatted request count, 3: "request"/"requests"
+#, php-format
+msgid "%1$s made %2$s %3$s"
+msgstr "%1$s выполнил %2$s %3$s"
+
+#. translators: %d: peak requests in a single minute
+#, php-format
+msgid ", peaking at %d/min"
+msgstr ", максимум — %d/мин"
+
+msgid "; it was blocked."
+msgstr "; он был заблокирован."
+
+msgid "; rate limiting kept it from impacting your site."
+msgstr "; ограничение частоты запросов не позволило ему повлиять на сайт."
+
+msgid "; all requests were allowed."
+msgstr "; все запросы были разрешены."
+
+msgid "Verified search engines"
+msgstr "Проверенные поисковые системы"
+
+msgid "Verified AI crawlers"
+msgstr "Проверенные ИИ-краулеры"
+
+msgid "Verified SEO crawlers"
+msgstr "Проверенные SEO-краулеры"
+
+msgid "Unknown automated"
+msgstr "Неизвестные автоматизированные запросы"
+
+msgid "Unverified bots"
+msgstr "Непроверенные боты"
+
+msgid "Malicious bots"
+msgstr "Вредоносные боты"
+
+msgid "Humans"
+msgstr "Люди"
+
+msgid "Monitor only"
+msgstr "Только мониторинг"
+
+msgid "No limit"
+msgstr "Без ограничений"
+
+#. translators: %d: requests per minute.
+#, php-format
+msgid "%d / min"
+msgstr "%d / мин"
+
+msgid "Strict"
+msgstr "Строгий"
+
+msgid "Balanced"
+msgstr "Сбалансированный"
+
+msgid "Field Does Not Exist"
+msgstr "Поле отсутствует"
+
+msgid "Not Current User"
+msgstr "Не текущий пользователь"
+
+msgid "Checks that a field is absent from the request."
+msgstr "Проверяет отсутствие поля в запросе."
+
+msgid "Checks if a request parameter user ID does not match the currently logged-in user."
+msgstr "Проверяет, что идентификатор пользователя в параметре запроса не совпадает с идентификатором текущего пользователя."
+
+msgid "Need help?"
+msgstr "Нужна помощь?"
+
+msgid "Dashboard"
+msgstr "Панель управления"
+
+#. translators: %d: number of bot requests blocked in the last 24 hours.
+#, php-format
+msgid "Bot Protection (%d blocked in 24h)"
+msgstr "Защита от ботов (заблокировано за 24 ч: %d)"
+
+msgid "Bot Protection"
+msgstr "Защита от ботов"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Blocked (24h)"
+msgstr "Заблокировано (24 ч)"
+
+msgid "still counting"
+msgstr "подсчёт продолжается"
+
+msgid "View full bot traffic report"
+msgstr "Открыть полный отчёт о трафике ботов"
+
+msgid "Preset"
+msgstr "Предустановка"
+
+msgid "change"
+msgstr "изменить"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Rate limits (requests / minute)"
+msgstr "Ограничения частоты (запросов в минуту)"
+
+msgid "Automated bad-bot traffic is logged but not blocked. Upgrade to Imunify360 to block bad bots."
+msgstr "Автоматизированный трафик вредоносных ботов регистрируется, но не блокируется. Обновите систему до Imunify360, чтобы блокировать вредоносных ботов."
+
+msgid "Allowed"
+msgstr "Разрешено"
+
+msgid "Rate-limited"
+msgstr "Ограничено"
+
+msgid "Blocked"
+msgstr "Заблокировано"
+
+msgid "Bots"
+msgstr "Боты"
+
+msgid "of all traffic · 24h"
+msgstr "всего трафика · 24 ч"
+
+msgid "Responses · 24h"
+msgstr "Ответы · 24 ч"
+
+msgid "Bot Traffic page"
+msgstr "Страница трафика ботов"
+
+msgid "Statistics paused"
+msgstr "Сбор статистики приостановлен"
+
+#. translators: %s: link to the Bot Traffic page.
+#, php-format
+msgid "You can enable statistics collection on the %s. Protection and the blocked counter keep running."
+msgstr "Сбор статистики можно включить на странице %s. Защита и счётчик блокировок продолжают работать."
+
+msgid "Turn off on this site"
+msgstr "Отключить на этом сайте"
+
+msgid "Turn back on"
+msgstr "Включить снова"
+
+msgid "Your site can't reach itself"
+msgstr "Сайт не может подключиться к самому себе"
+
+msgid "Your site couldn't reach itself, so scheduled tasks — including automatic bot-data updates — may not run."
+msgstr "Сайт не смог подключиться к самому себе, поэтому запланированные задачи, включая автоматическое обновление данных о ботах, могут не выполняться."
+
+msgid "Re-check"
+msgstr "Проверить снова"
+
+msgid "Dismiss"
+msgstr "Закрыть"
+
+msgid "Your site can't reach itself — scheduled updates may not run."
+msgstr "Сайт не может подключиться к самому себе — запланированные обновления могут не выполняться."
+
+msgid "Disabled by hosting provider"
+msgstr "Отключено хостинг-провайдером"
+
+msgid "Disabled in wp-config.php"
+msgstr "Отключено в wp-config.php"
+
+msgid "Disabled on this site"
+msgstr "Отключено на этом сайте"
+
+msgid "Active"
+msgstr "Активно"
+
+msgid "Forbidden."
+msgstr "Запрещено."
+
+msgid "Invalid action."
+msgstr "Недействительное действие."
+
+msgid "Bot blocking requires Imunify360. This site can only monitor bot traffic."
+msgstr "Для блокировки ботов требуется Imunify360. На этом сайте можно только отслеживать трафик ботов."
+
+msgid "Settings could not be saved."
+msgstr "Не удалось сохранить настройки."
+
+msgid "Bot Traffic"
+msgstr "Трафик ботов"
+
+msgid "Automated traffic Imunify Security saw on this site — classified, counted, and acted on."
+msgstr "Автоматизированный трафик, обнаруженный Imunify Security на этом сайте, классифицируется, подсчитывается и обрабатывается."
+
+msgid "Bot-traffic statistics storage is currently unavailable. Protection is unaffected."
+msgstr "Хранилище статистики трафика ботов сейчас недоступно. Защита не затронута."
+
+#. translators: %d: number of hours in the reporting window.
+#, php-format
+msgid "Last %d hours"
+msgstr "Последние %d ч"
+
+msgid "On"
+msgstr "Вкл."
+
+msgid "Off"
+msgstr "Выкл."
+
+msgid "Collecting"
+msgstr "Сбор данных"
+
+msgid "Paused"
+msgstr "Приостановлено"
+
+#. translators: %s: formatted total request count.
+#, php-format
+msgid "%s total requests"
+msgstr "Всего запросов: %s"
+
+msgid "Protection is off"
+msgstr "Защита отключена"
+
+msgid "Reporting window"
+msgstr "Отчётный период"
+
+msgid "Statistics collection"
+msgstr "Сбор статистики"
+
+#. translators: %s: database storage engine name, e.g. InnoDB.
+#, php-format
+msgid "Storage healthy · %s"
+msgstr "Хранилище работает нормально · %s"
+
+msgid "Storage healthy"
+msgstr "Хранилище работает нормально"
+
+msgid "Preset rate limits"
+msgstr "Предустановленные ограничения частоты"
+
+msgid "Human visitors"
+msgstr "Посетители-люди"
+
+msgid "Bot requests"
+msgstr "Запросы ботов"
+
+msgid "Rate-limited (429)"
+msgstr "Ограничено (429)"
+
+msgid "Blocked (403)"
+msgstr "Заблокировано (403)"
+
+msgid "Bot requests over time"
+msgstr "Запросы ботов во времени"
+
+msgid "Hourly, last 24h · stacked by action taken"
+msgstr "Почасовые данные за последние 24 ч · сгруппированы по действию"
+
+msgid "No bot requests in the last 24 hours."
+msgstr "За последние 24 часа запросов ботов не было."
+
+msgid "The timeline plots bot requests only."
+msgstr "На временной шкале отображаются только запросы ботов."
+
+msgid "What happened"
+msgstr "Что произошло"
+
+msgid "A short summary, generated from the aggregates"
+msgstr "Краткая сводка, созданная на основе агрегированных данных"
+
+msgid "By classification"
+msgstr "По классификации"
+
+msgid "Share of all traffic by category · click the caret (›) to expand a category, then a bot for its top IPs"
+msgstr "Доля всего трафика по категориям · нажмите на стрелку (›), чтобы раскрыть категорию, затем нажмите на бота, чтобы увидеть его основные IP-адреса"
+
+msgid "Nothing to classify yet — no traffic recorded."
+msgstr "Пока нечего классифицировать — трафик не записан."
+
+msgid "Bot"
+msgstr "Бот"
+
+msgid "Peak / min"
+msgstr "Пиковое значение / мин"
+
+msgid "Requests"
+msgstr "Запросы"
+
+msgid "Action"
+msgstr "Действие"
+
+msgid "Top bots"
+msgstr "Популярные боты"
+
+msgid "No named bots seen in the last 24 hours."
+msgstr "За последние 24 часа именованные боты не обнаружены."
+
+msgid "By request volume · click the caret (›) to reveal a bot's top IPs"
+msgstr "По объёму запросов · нажмите на стрелку (›), чтобы увидеть основные IP-адреса бота"
+
+msgid "Category"
+msgstr "Категория"
+
+#. translators: %s: formatted count of further IP addresses.
+#, php-format
+msgid "+ %s more IP address"
+msgid_plural "+ %s more IP addresses"
+msgstr[0] "+ ещё %s IP-адрес"
+msgstr[1] "+ ещё %s IP-адреса"
+msgstr[2] "+ ещё %s IP-адресов"
+
+msgid "IP address"
+msgstr "IP-адрес"
+
+msgid "Bot-traffic statistics collection is turned off. Protection is still active."
+msgstr "Сбор статистики трафика ботов отключён. Защита продолжает работать."
+
+msgid "Stop collecting bot-traffic statistics"
+msgstr "Прекратить сбор статистики трафика ботов"
+
+msgid "Resume collecting bot-traffic statistics"
+msgstr "Возобновить сбор статистики трафика ботов"
+
+msgid "Imunify Security removed a malicious background worker from your browser. The page will reload once to finish cleaning up."
+msgstr "Imunify Security удалил вредоносный фоновый процесс из вашего браузера. Страница будет перезагружена один раз, чтобы завершить очистку."
+
+msgid "Imunify Security keeps finding a malicious background worker on this site. The server itself still needs to be cleaned."
+msgstr "Imunify Security продолжает находить вредоносный фоновый процесс на этом сайте. Сам сервер всё ещё нуждается в очистке."
+
+msgid "Allowlisted"
+msgstr "В списке разрешённых"
+
+msgid "User agent"
+msgstr "User-Agent"
+
+msgid "REST API route"
+msgstr "Маршрут REST API"
+
+msgid "Path"
+msgstr "Путь"
+
+msgid "WordPress internals"
+msgstr "Внутренние запросы WordPress"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "This server"
+msgstr "Этот сервер"
+
+#. translators: %d: a whole-number percentage.
+#, php-format
+msgid "%d%%"
+msgstr "%d%%"
+
+msgid "Verdicts for bot requests"
+msgstr "Решения по запросам ботов"
+
+msgid "Matched by"
+msgstr "Совпадение по"
+
+msgid "Share"
+msgstr "Доля"
+
+msgid "Allowed, not checked"
+msgstr "Разрешено, без проверки"
+
+msgid "Requests that matched an allowlist rule skip bot checks and rate limits."
+msgstr "Запросы, совпавшие с правилом списка разрешённых, не проходят проверку на ботов и ограничение частоты."
+
+#. translators: 1: formatted request count, 2: "request"/"requests", 3: formatted percentage of all traffic, e.g. "86%".
+#, php-format
+msgid "Human visitors made %1$s %2$s — %3$s of all traffic."
+msgstr "Посетители-люди выполнили %1$s %2$s — %3$s всего трафика."
+
+#. translators: %s: a formatted percentage, e.g. "86%".
+#, php-format
+msgid "%s of all traffic"
+msgstr "%s всего трафика"
+
+#. translators: %s: a formatted percentage, e.g. "86%". Allowlisted requests skip the bot checks.
+#, php-format
+msgid "%s of all traffic · not checked"
+msgstr "%s всего трафика · без проверки"
+
+#. translators: 1: formatted percentage of bot requests allowed, 2: rate-limited, 3: blocked, each e.g. "86%".
+#, php-format
+msgid "Bot requests: %1$s allowed, %2$s rate-limited, %3$s blocked"
+msgstr "Запросы ботов: %1$s разрешено, %2$s ограничено, %3$s заблокировано"
+
+#. translators: 1: kind of rule, such as "IP address", 2: who manages it, such as "set by your hosting provider in Imunify360".
+#, php-format
+msgid "Allowlisted, matched by %1$s rule (%2$s)."
+msgstr "В списке разрешённых: совпадение по правилу (%1$s, %2$s)."
+
+msgid "Your hosting provider also trusts some IP addresses in Imunify360."
+msgstr "Ваш хостинг-провайдер также доверяет некоторым IP-адресам в Imunify360."

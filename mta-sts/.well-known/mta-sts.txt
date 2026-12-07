@@ -1,0 +1,6 @@
+version: STSv1
+mode: enforce
+mx: fallbackmx.spamexperts.eu
+mx: lastmx.spamexperts.net
+mx: mx.spamexperts.com
+max_age: 604800

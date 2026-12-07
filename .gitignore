@@ -1,0 +1,31 @@
+# Credentials
+wp-config.php
+.env
+.env.*
+
+# Certificates
+*.pfx
+*.p12
+*.pem
+*.key
+certificate.zip
+
+# Database backups
+*.sql
+*.sql.gz
+*.dump
+
+# Logs
+*.log
+error_log
+bd_logs/
+
+# Hosting configuration
+.user.ini
+
+# Email configuration
+smtp/
+
+# OS files
+.DS_Store
+Thumbs.db

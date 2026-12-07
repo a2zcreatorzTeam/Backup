@@ -1,0 +1,1084 @@
+# Copyright (C) 2026 CloudLinux
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Imunify Security 4.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/imunify-security\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-16T06:35:17+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: imunify-security\n"
+
+#. Plugin Name of the plugin
+msgid "Imunify Security"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://imunify360.com/imunify-security-wp-plugin/"
+msgstr ""
+
+#. Description of the plugin
+msgid "Imunify Security plugin for WordPress is a comprehensive tool offering malware scanning, firewall protection, and intrusion detection for WordPress websites."
+msgstr ""
+
+#. Author of the plugin
+msgid "CloudLinux"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://www.cloudlinux.com"
+msgstr ""
+
+msgid "Insufficient permissions."
+msgstr ""
+
+msgid "Invalid security token."
+msgstr ""
+
+msgid "Invalid input data."
+msgstr ""
+
+msgid "Rule ID is required."
+msgstr ""
+
+msgid "Could not update bot protection settings. Please try again."
+msgstr ""
+
+msgid "Could not update statistics settings. Please try again."
+msgstr ""
+
+msgid "IP address"
+msgstr ""
+
+msgid "User agent"
+msgstr ""
+
+msgid "REST API route"
+msgstr ""
+
+msgid "Path"
+msgstr ""
+
+msgid "WordPress internals"
+msgstr ""
+
+msgid "WooCommerce"
+msgstr ""
+
+msgid "This server"
+msgstr ""
+
+msgid "request"
+msgstr ""
+
+msgid "requests"
+msgstr ""
+
+#. translators: 1: bot name, 2: formatted request count, 3: "request"/"requests"
+msgid "%1$s made %2$s %3$s"
+msgstr ""
+
+#. translators: %d: peak requests in a single minute
+msgid ", peaking at %d/min"
+msgstr ""
+
+#. translators: 1: formatted request count, 2: "request"/"requests", 3: formatted percentage of all traffic, e.g. "86%".
+msgid "Human visitors made %1$s %2$s — %3$s of all traffic."
+msgstr ""
+
+#. translators: %d: a whole-number percentage.
+msgid "%d%%"
+msgstr ""
+
+msgid "; it was blocked."
+msgstr ""
+
+msgid "; rate limiting kept it from impacting your site."
+msgstr ""
+
+msgid "; all requests were allowed."
+msgstr ""
+
+msgid "Verified search engines"
+msgstr ""
+
+msgid "Verified AI crawlers"
+msgstr ""
+
+msgid "Verified SEO crawlers"
+msgstr ""
+
+msgid "Unknown automated"
+msgstr ""
+
+msgid "Unverified bots"
+msgstr ""
+
+msgid "Malicious bots"
+msgstr ""
+
+msgid "Humans"
+msgstr ""
+
+msgid "Allowlisted"
+msgstr ""
+
+msgid "Monitor only"
+msgstr ""
+
+msgid "Block"
+msgstr ""
+
+msgid "No limit"
+msgstr ""
+
+#. translators: %d: requests per minute.
+msgid "%d / min"
+msgstr ""
+
+msgid "Strict"
+msgstr ""
+
+msgid "Balanced"
+msgstr ""
+
+#. translators: 1: the entry, 2: path of another site in the network, such as /site2, 3: the address the entry covers on that site.
+msgid "\"%1$s\" points into %2$s, another site in this network. Paths are relative to each site's address, so on that site this entry covers %3$s."
+msgstr ""
+
+#. translators: 1: the entry, 2: path of another site in the network, such as /site2, 3: the address the entry covers on that site, 4: the path to enter instead.
+msgid "\"%1$s\" points into %2$s, another site in this network. Paths are relative to each site's address, so on that site this entry covers %3$s. To cover %4$s on every site, enter %4$s."
+msgstr ""
+
+msgid "The allowlist was not sent in the expected format. Nothing was saved."
+msgstr ""
+
+#. translators: %d: position of the entry in its list, starting at 1.
+msgid "Entry %d is not in the expected format."
+msgstr ""
+
+#. translators: %d: position of the entry in its list, starting at 1.
+msgid "Entry %d is empty."
+msgstr ""
+
+#. translators: %d: position of the entry in its list, starting at 1.
+msgid "Entry %d contains characters that are not allowed."
+msgstr ""
+
+#. translators: 1: the entry, shortened, 2: maximum number of characters.
+msgid "\"%1$s\" is longer than %2$d characters."
+msgstr ""
+
+#. translators: 1: the first entry over the limit, 2: maximum number of entries in the list.
+msgid "\"%1$s\" is over the limit of %2$d entries for this list."
+msgstr ""
+
+#. translators: 1: the entry, 2: path of the site's home URL, such as /blog.
+msgid "\"%1$s\" starts with your site's path, %2$s. Paths here are relative to it, so leave that part out."
+msgstr ""
+
+#. translators: 1: the entry, 2: path of the site's home URL, such as /blog.
+msgid "\"%1$s\" is outside your site's path, %2$s. Paths here are relative to it, so this entry covers a different page."
+msgstr ""
+
+#. translators: 1: the entry, 2: minimum number of characters.
+msgid "\"%1$s\" is shorter than %2$d characters."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" is not a valid IPv4 or IPv6 address or CIDR range."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" covers every IP address. To turn bot protection off, use its on/off switch."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" is a very large range. Every address in it skips bot protection."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" is not a valid REST API route prefix. Use letters, digits, dots, dashes and underscores, and * for one whole segment."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" starts with *. The first segment must be a fixed namespace, such as myplugin/."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" is part of the WordPress core REST API. Bots can use it to read your content."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" must start with /."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" covers the whole site. To turn bot protection off, use its on/off switch."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" is made only of * segments, so it covers almost every page."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" contains a . or .. segment."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" contains a query string or fragment (? or #). They are ignored when matching, so remove them."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" uses * inside a segment. * can only stand for one whole segment, as in /downloads/*."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" covers a sensitive WordPress path. Bots that reach it skip bot protection."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" is a REST API path. Use the REST API routes list instead: it also matches ?rest_route= requests, and a path entry does not."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" allows every AJAX action of every plugin. To allow one service, add its IP address instead."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "\"%s\" is part of normal web browser user agents, so it would allow almost every visitor."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "Anyone can send \"%s\" as their user agent. Use it only for tools you cannot allowlist by IP address."
+msgstr ""
+
+msgid "Field Exists"
+msgstr ""
+
+msgid "Field Does Not Exist"
+msgstr ""
+
+msgid "Field Equals"
+msgstr ""
+
+msgid "Field Contains"
+msgstr ""
+
+msgid "Field Regex"
+msgstr ""
+
+msgid "XSS Detection"
+msgstr ""
+
+msgid "SQL Injection Detection"
+msgstr ""
+
+msgid "Missing Capability"
+msgstr ""
+
+msgid "Probabilistic Trigger"
+msgstr ""
+
+msgid "Not Current User"
+msgstr ""
+
+msgid "Checks if a field exists in GET or POST data."
+msgstr ""
+
+msgid "Checks that a field is absent from the request."
+msgstr ""
+
+msgid "Checks if a field equals a specific value after sanitization."
+msgstr ""
+
+msgid "Checks if a field contains a specific value."
+msgstr ""
+
+msgid "Checks if a field matches a regular expression pattern."
+msgstr ""
+
+msgid "Detects XSS (Cross-Site Scripting) attacks in field data."
+msgstr ""
+
+msgid "Detects SQL injection attacks in field data."
+msgstr ""
+
+msgid "Check if user is missing a specific WordPress capability"
+msgstr ""
+
+msgid "Triggers with a configurable probability per request."
+msgstr ""
+
+msgid "Checks if a request parameter user ID does not match the currently logged-in user."
+msgstr ""
+
+msgid "Pass"
+msgstr ""
+
+msgid "Allows the action to proceed normally."
+msgstr ""
+
+msgid "Blocks the action and returns a 403 response."
+msgstr ""
+
+msgid "Imunify Security removed a malicious background worker from your browser. The page will reload once to finish cleaning up."
+msgstr ""
+
+msgid "Imunify Security keeps finding a malicious background worker on this site. The server itself still needs to be cleaned."
+msgstr ""
+
+msgctxt "scan date format"
+msgid "j M"
+msgstr ""
+
+msgctxt "scan time format"
+msgid "g:i A"
+msgstr ""
+
+#. translators: 1: Date (e.g. "25 Dec"), 2: Time (e.g. "8:00 PM")
+msgctxt "scan time"
+msgid "%1$s at %2$s"
+msgstr ""
+
+msgctxt "detection date format"
+msgid "M j"
+msgstr ""
+
+#. translators: %d: number of seconds
+msgid "%d sec ago"
+msgid_plural "%d secs ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of minutes
+msgid "%d min ago"
+msgid_plural "%d mins ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of hours
+msgid "%d hr ago"
+msgid_plural "%d hrs ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Need help?"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Malware Scanning"
+msgstr ""
+
+msgid "Malware Cleanup"
+msgstr ""
+
+msgid "Proactive Defence"
+msgstr ""
+
+msgid "Cleaned"
+msgstr ""
+
+msgid "Content removed"
+msgstr ""
+
+msgid "Cleanup in progress"
+msgstr ""
+
+msgid "Infected"
+msgstr ""
+
+msgid "Quarantined"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Allowlist"
+msgstr ""
+
+msgid "Manage ›"
+msgstr ""
+
+msgid "Requests that match a rule skip bot checks and rate limits. Your entries are added to the rules your hosting provider set in Imunify360 and the rules Imunify Security maintains for you. You cannot change those rules here. They update automatically."
+msgstr ""
+
+msgid "Only a network administrator can change the allowlist. It applies to every site in this network."
+msgstr ""
+
+msgid "The entries apply to every site in this network."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Allowlist lists"
+msgstr ""
+
+#. translators: %d: number of rules for requests the server sends to itself.
+msgid "Also always allowed: requests that this server sends to itself (%d rule)."
+msgid_plural "Also always allowed: requests that this server sends to itself (%d rules)."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "No unsaved changes"
+msgstr ""
+
+msgid "Discard"
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+#. translators: %s: the entry that was added.
+msgid "%s was added. Save the changes to apply it."
+msgstr ""
+
+#. translators: %s: the entry.
+msgid "%s is already in your list."
+msgstr ""
+
+#. translators: %s: maximum number of entries in the list.
+msgid "This list is full (%s entries). Remove an entry first."
+msgstr ""
+
+msgid "Add anyway"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+#. translators: %s: the entry to remove.
+msgid "Remove %s"
+msgstr ""
+
+msgid "Undo"
+msgstr ""
+
+#. translators: %s: the removed entry.
+msgid "Undo removing %s"
+msgstr ""
+
+msgid "new"
+msgstr ""
+
+#. translators: 1: formatted number of entries in the list, 2: formatted maximum number of entries.
+msgid "%1$s of %2$s"
+msgstr ""
+
+#. translators: %s: number of entries added or removed and not saved yet.
+msgid "Unsaved changes: %s"
+msgstr ""
+
+msgid "Checking…"
+msgstr ""
+
+msgid "Saving…"
+msgstr ""
+
+msgid "Wait until the changes are saved, then add the entry again."
+msgstr ""
+
+msgid "The request failed. Check your connection and try again."
+msgstr ""
+
+msgid "Your session has expired. Reload the page and try again."
+msgstr ""
+
+#. translators: 1: kind of rule, such as "Path", 2: the rule, 3: who manages it, such as "added by you".
+msgid "Allowlisted, matched by %1$s rule %2$s (%3$s)."
+msgstr ""
+
+#. translators: 1: kind of rule, such as "IP address", 2: who manages it, such as "set by your hosting provider in Imunify360".
+msgid "Allowlisted, matched by %1$s rule (%2$s)."
+msgstr ""
+
+msgid "The request skips bot checks and rate limits."
+msgstr ""
+
+msgid "Not allowlisted."
+msgstr ""
+
+msgid "No rule matches, so the request goes through bot checks and rate limits as usual."
+msgstr ""
+
+#. translators: %s: the note the site owner wrote for the entry.
+msgid "Your note: %s"
+msgstr ""
+
+#. translators: %s: path and query of the request that was checked.
+msgid "Checked request: %s"
+msgstr ""
+
+msgid "Bot protection is off on this site, so no request is checked right now."
+msgstr ""
+
+msgid "You are not allowed to change the allowlist."
+msgstr ""
+
+msgid "Invalid request."
+msgstr ""
+
+msgid "Nothing was saved. Fix the entries marked in red and save again."
+msgstr ""
+
+msgid "Not saved. Please try again."
+msgstr ""
+
+msgid "Saved. The new rules take effect within an hour."
+msgstr ""
+
+msgid "Saved. The new rules apply from the next request."
+msgstr ""
+
+msgid "Some of your unsaved entries are not valid. Fix them, then check again."
+msgstr ""
+
+msgid "Enter a full URL, such as https://example.com/feed/, or a path that starts with /."
+msgstr ""
+
+msgid "Enter one IPv4 or IPv6 address."
+msgstr ""
+
+msgid "The user agent must be one line of text, up to 2,048 bytes."
+msgstr ""
+
+msgid "set by your hosting provider in Imunify360"
+msgstr ""
+
+msgid "maintained by Imunify Security"
+msgstr ""
+
+msgid "added by you"
+msgstr ""
+
+msgid "added by you, not saved yet"
+msgstr ""
+
+#. translators: %s: formatted number of allowlist rules in effect.
+msgid "%s rule in effect"
+msgid_plural "%s rules in effect"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: formatted number of allowlist entries the site owner added.
+msgid "%s added by you"
+msgid_plural "%s added by you"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: formatted number of allowlist rules in effect.
+msgid "Manage allowlist (%s rule) ›"
+msgid_plural "Manage allowlist (%s rules) ›"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "WordPress cron"
+msgstr ""
+
+msgid "REST API discovery (the root only)"
+msgstr ""
+
+msgid "Site Health checks only"
+msgstr ""
+
+msgid "WooCommerce cart"
+msgstr ""
+
+msgid "WooCommerce checkout"
+msgstr ""
+
+msgid "WooCommerce store requests"
+msgstr ""
+
+msgid "User agents are easy to fake. Any bot can send the same text and skip all checks. Use an IP address instead when the service publishes one."
+msgstr ""
+
+msgid "Note (optional)"
+msgstr ""
+
+msgid "What is it for?"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Your entries"
+msgstr ""
+
+msgid "Entry"
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "Your hosting provider also trusts some IP addresses in Imunify360."
+msgstr ""
+
+msgid "Maintained by Imunify Security"
+msgstr ""
+
+msgid "For"
+msgstr ""
+
+msgid "See whether a request would be allowlisted, and by which rule. Your unsaved changes are included. No request is sent to your site."
+msgstr ""
+
+#. translators: %s: path of the site's home URL, such as /blog.
+msgid "Paths are relative to your site's path, %s."
+msgstr ""
+
+msgid "Check a request"
+msgstr ""
+
+msgid "URL"
+msgstr ""
+
+msgid "https://example.com/feed/"
+msgstr ""
+
+msgid "203.0.113.24"
+msgstr ""
+
+msgid "MyMonitor/1.0"
+msgstr ""
+
+msgid "Check"
+msgstr ""
+
+msgid "IP addresses"
+msgstr ""
+
+msgid "REST API routes"
+msgstr ""
+
+msgid "Paths"
+msgstr ""
+
+msgid "User agents"
+msgstr ""
+
+msgid "One IPv4 or IPv6 address, or a CIDR range. Requests from these addresses are always allowlisted."
+msgstr ""
+
+msgid "IP address or range"
+msgstr ""
+
+msgid "203.0.113.24 or 198.51.100.0/24"
+msgstr ""
+
+msgid "You have not added any IP addresses."
+msgstr ""
+
+#. translators: 1: example route prefix, 2: REST URL form, 3: query-string form, 4: the wildcard character, 5: example prefix with a wildcard.
+msgid "A route prefix such as %1$s. It covers every route below it, sent as %2$s or %3$s. %4$s stands for one whole segment, as in %5$s. You can paste a full URL."
+msgstr ""
+
+msgid "myplugin/v1/ or a full /wp-json/… URL"
+msgstr ""
+
+msgid "You have not added any REST API routes."
+msgstr ""
+
+msgid "Updated automatically."
+msgstr ""
+
+#. translators: 1: example path, 2: a path below it, 3: a path that is not below it, 4: the wildcard character, 5: example path with a wildcard.
+msgid "A path such as %1$s. It covers the path and everything below it (%2$s, not %3$s). %4$s stands for one whole segment, as in %5$s. The query string is not matched."
+msgstr ""
+
+msgid "/my-path or a full URL"
+msgstr ""
+
+msgid "You have not added any paths."
+msgstr ""
+
+msgid "Updated with the plugin."
+msgstr ""
+
+#. translators: %s: example user agent text.
+msgid "Text that the user agent contains, at least 4 characters, in any letter case. Use the part that names the tool, for example %s."
+msgstr ""
+
+msgid "User agent text"
+msgstr ""
+
+msgid "MyMonitor"
+msgstr ""
+
+msgid "You have not added any user agents."
+msgstr ""
+
+#. translators: %d: number of bot requests blocked in the last 24 hours.
+msgid "Bot Protection (%d blocked in 24h)"
+msgstr ""
+
+msgid "Bot Protection"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Blocked (24h)"
+msgstr ""
+
+msgid "still counting"
+msgstr ""
+
+msgid "View full bot traffic report"
+msgstr ""
+
+msgid "Preset"
+msgstr ""
+
+msgid "change"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Rate limits (requests / minute)"
+msgstr ""
+
+msgid "Automated bad-bot traffic is logged but not blocked. Upgrade to Imunify360 to block bad bots."
+msgstr ""
+
+msgid "Upgrade now"
+msgstr ""
+
+msgid "Monitoring"
+msgstr ""
+
+msgid "Allowed"
+msgstr ""
+
+msgid "Rate-limited"
+msgstr ""
+
+msgid "Blocked"
+msgstr ""
+
+msgid "Bots"
+msgstr ""
+
+msgid "of all traffic · 24h"
+msgstr ""
+
+msgid "Responses · 24h"
+msgstr ""
+
+msgid "Bot Traffic page"
+msgstr ""
+
+msgid "Statistics paused"
+msgstr ""
+
+#. translators: %s: link to the Bot Traffic page.
+msgid "You can enable statistics collection on the %s. Protection and the blocked counter keep running."
+msgstr ""
+
+msgid "Turn off on this site"
+msgstr ""
+
+msgid "Turn back on"
+msgstr ""
+
+msgid "Your site can't reach itself"
+msgstr ""
+
+msgid "Your site couldn't reach itself, so scheduled tasks — including automatic bot-data updates — may not run."
+msgstr ""
+
+msgid "Re-check"
+msgstr ""
+
+msgid "Dismiss"
+msgstr ""
+
+msgid "Your site can't reach itself — scheduled updates may not run."
+msgstr ""
+
+msgid "Disabled by hosting provider"
+msgstr ""
+
+msgid "Disabled in wp-config.php"
+msgstr ""
+
+msgid "Disabled on this site"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Forbidden."
+msgstr ""
+
+msgid "Invalid action."
+msgstr ""
+
+msgid "Bot blocking requires Imunify360. This site can only monitor bot traffic."
+msgstr ""
+
+msgid "Settings could not be saved."
+msgstr ""
+
+msgid "Bot Traffic"
+msgstr ""
+
+msgid "Automated traffic Imunify Security saw on this site — classified, counted, and acted on."
+msgstr ""
+
+msgid "Bot-traffic statistics storage is currently unavailable. Protection is unaffected."
+msgstr ""
+
+#. translators: %d: number of hours in the reporting window.
+msgid "Last %d hours"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Collecting"
+msgstr ""
+
+msgid "Paused"
+msgstr ""
+
+#. translators: %s: formatted total request count.
+msgid "%s total requests"
+msgstr ""
+
+msgid "Protection is off"
+msgstr ""
+
+msgid "Reporting window"
+msgstr ""
+
+msgid "Statistics collection"
+msgstr ""
+
+#. translators: %s: database storage engine name, e.g. InnoDB.
+msgid "Storage healthy · %s"
+msgstr ""
+
+msgid "Storage healthy"
+msgstr ""
+
+msgid "Preset rate limits"
+msgstr ""
+
+#. translators: %s: a formatted percentage, e.g. "86%".
+msgid "%s of all traffic"
+msgstr ""
+
+#. translators: %s: a formatted percentage, e.g. "86%". Allowlisted requests skip the bot checks.
+msgid "%s of all traffic · not checked"
+msgstr ""
+
+msgid "Human visitors"
+msgstr ""
+
+msgid "Bot requests"
+msgstr ""
+
+msgid "Rate-limited (429)"
+msgstr ""
+
+msgid "Blocked (403)"
+msgstr ""
+
+msgid "Verdicts for bot requests"
+msgstr ""
+
+#. translators: 1: formatted percentage of bot requests allowed, 2: rate-limited, 3: blocked, each e.g. "86%".
+msgid "Bot requests: %1$s allowed, %2$s rate-limited, %3$s blocked"
+msgstr ""
+
+msgid "Bot requests over time"
+msgstr ""
+
+msgid "Hourly, last 24h · stacked by action taken"
+msgstr ""
+
+msgid "No bot requests in the last 24 hours."
+msgstr ""
+
+msgid "The timeline plots bot requests only."
+msgstr ""
+
+msgid "What happened"
+msgstr ""
+
+msgid "A short summary, generated from the aggregates"
+msgstr ""
+
+msgid "By classification"
+msgstr ""
+
+msgid "Share of all traffic by category · click the caret (›) to expand a category, then a bot for its top IPs"
+msgstr ""
+
+msgid "Nothing to classify yet — no traffic recorded."
+msgstr ""
+
+msgid "Bot"
+msgstr ""
+
+msgid "Peak / min"
+msgstr ""
+
+msgid "Requests"
+msgstr ""
+
+msgid "Action"
+msgstr ""
+
+msgid "Matched by"
+msgstr ""
+
+msgid "Share"
+msgstr ""
+
+msgid "Allowed, not checked"
+msgstr ""
+
+msgid "Requests that matched an allowlist rule skip bot checks and rate limits."
+msgstr ""
+
+msgid "Top bots"
+msgstr ""
+
+msgid "No named bots seen in the last 24 hours."
+msgstr ""
+
+msgid "By request volume · click the caret (›) to reveal a bot's top IPs"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+#. translators: %s: formatted count of further IP addresses.
+msgid "+ %s more IP address"
+msgid_plural "+ %s more IP addresses"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Bot-traffic statistics collection is turned off. Protection is still active."
+msgstr ""
+
+msgid "Stop collecting bot-traffic statistics"
+msgstr ""
+
+msgid "Resume collecting bot-traffic statistics"
+msgstr ""
+
+msgid "Attacks are logged but not blocked. Upgrade to Imunify360 to enable full WAF protection."
+msgstr ""
+
+msgid "Invalid snooze duration"
+msgstr ""
+
+msgid "Not protected"
+msgstr ""
+
+msgid "Protected"
+msgstr ""
+
+msgid "Imunify Software is not installed"
+msgstr ""
+
+msgid "Get Imunify360"
+msgstr ""
+
+msgid "Get protected"
+msgstr ""
+
+msgid "Last scan:"
+msgstr ""
+
+msgid "never"
+msgstr ""
+
+msgid "Next scan:"
+msgstr ""
+
+msgid "not scheduled"
+msgstr ""
+
+msgid "Malware Protection"
+msgstr ""
+
+msgid "No malware found"
+msgstr ""
+
+#. translators: %d: number of malware items
+msgid "Malware Protection (%d)"
+msgstr ""
+
+#. translators: %d: number of WAF incidents
+msgid "Web Application Firewall (%d)"
+msgstr ""
+
+msgid "Web Application Firewall"
+msgstr ""
+
+msgid "Hide notifications"
+msgstr ""
+
+#. translators: %d: number of malware items found
+msgid "%d malware found"
+msgid_plural "%d malware found"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Show more results"
+msgstr ""
+
+msgid "Latest incidents (7 days)"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Component"
+msgstr ""
+
+msgid "CVE"
+msgstr ""
+
+msgid "Severity"
+msgstr ""
+
+msgid "Count"
+msgstr ""
+
+msgid "Snooze for:"
+msgstr ""
+
+#. translators: %d: number of weeks
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Snooze"
+msgstr ""

@@ -1,0 +1,40 @@
+<?php
+defined( 'ABSPATH' ) || exit;
+// Auto-generated. Do not edit by hand.
+
+return array(
+    'source_url' => 'MANUAL',
+    'fetched_at' => '2026-10-28T17:03:42+00:00',
+    'checksum' => 'sha256:29769d76af7e8b8f81ae1264bbda9f9f67b7291ea0b7fb76dd315f8b53f23fce',
+    'signatures' => array(
+        'sqlmap',
+        'nikto',
+        'nmap',
+        'masscan',
+        'zgrab',
+        'Nessus',
+        'OpenVAS',
+        'OpenVASVT',
+        'w3af',
+        'skipfish',
+        'dirbuster',
+        'gobuster',
+        'wpscan',
+        'acunetix',
+        'netsparker',
+        'WebInspect',
+        'AppScan',
+        'havij',
+        'arachni',
+        'wfuzz',
+        'hydra',
+        'medusa',
+        'feroxbuster',
+        'ffuf',
+        'wget/0',
+        'Baiduspider/test',
+        'Scrapy',
+        'Xenu Link Sleuth',
+    ),
+    'note' => 'offensive security tools; deliberately excludes generic HTTP-library UAs (python-requests, go-http-client, curl) which have overwhelming legitimate use',
+);
